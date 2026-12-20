@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>어느꽃날 링크 모음</title>
+<meta name="description" content="어느꽃날 공식 스마트스토어, 추천 픽(쿠팡 파트너스), 유튜브·인스타그램·스레드 링크를 한곳에 모았습니다.">
+<meta property="og:title" content="어느꽃날 · 공식 스토어 &amp; 추천 픽">
+<meta property="og:description" content="꽃·향기·인테리어 소품으로 일상을 조금 더 다정하게 채우는 기록">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #FAF6F3;
+    --surface: #FFFFFF;
+    --surface-2: #F2EAE4;
+    --ink: #241D1D;
+    --muted: #6E6161;
+    --border: #E6DDD6;
+    --rose: #C25964;
+    --rose-soft: rgba(194, 89, 100, 0.11);
+    --sage: #3D7A52;
+    --sage-soft: rgba(61, 122, 82, 0.12);
+    --store: #03934B;
+    --store-dark: #027A3E;
+    --radius: 18px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151212;
+      --surface: #201B1B;
+      --surface-2: #2B2424;
+      --ink: #F5EFEF;
+      --muted: #B0A2A2;
+      --border: #382F2F;
+      --rose: #E5828D;
+      --rose-soft: rgba(229, 130, 141, 0.16);
+      --sage: #71C48C;
+      --sage-soft: rgba(113, 196, 140, 0.16);
+      --store: #1DB969;
+      --store-dark: #169C57;
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.5;
+    padding: 20px 16px calc(36px + env(safe-area-inset-bottom));
+  }
+
+  .wrap {
+    max-width: 480px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  @media (min-width: 820px) {
+    .wrap {
+      max-width: 880px;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .profile-card { position: sticky; top: 20px; }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+
+  .profile-card { text-align: center; }
+
+  .monogram {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 12px;
+    border-radius: 999px;
+    background: var(--rose-soft);
+    color: var(--rose);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 23px;
+    line-height: 1.25;
+  }
+
+  .handle {
+    margin: 4px 0 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .bio {
+    margin: 0 0 16px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .social-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.12s ease;
+  }
+  .social-btn:active { transform: scale(0.97); }
+
+  .main-col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+
+  /* SmartStore Hero Card */
+  .store-card {
+    background: var(--surface);
+    border: 2px solid var(--store);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+  }
+
+  .store-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--store);
+    background: var(--sage-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+
+  .store-title {
+    margin: 0 0 4px;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+
+  .store-desc {
+    margin: 0 0 14px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+
+  .store-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    border-radius: 13px;
+    background: var(--store);
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .store-cta:active { transform: scale(0.98); background: var(--store-dark); }
+
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .section-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .section-sub {
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .toggle-edit {
+    min-height: 36px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .toggle-edit.active {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: #fff;
+  }
+
+  .search-input {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .cat-tabs {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+    scrollbar-width: none;
+  }
+  .cat-tabs::-webkit-scrollbar { display: none; }
+
+  .cat-btn {
+    flex-shrink: 0;
+    min-height: 36px;
+    padding: 0 13px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .cat-btn.active {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: #fff;
+  }
+
+  .link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .link-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+  }
+  .link-item.hidden { display: none; }
+  .link-item.has-url:hover { border-color: var(--rose); }
+
+  .link-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .link-info { min-width: 0; }
+
+  .link-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--rose);
+    background: var(--rose-soft);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 4px;
+  }
+  .link-tag.tip {
+    color: var(--sage);
+    background: var(--sage-soft);
+  }
+
+  .link-title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .link-desc {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .go-btn {
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 12px;
+    background: var(--rose);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .go-btn.pending {
+    background: var(--surface-2);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    pointer-events: none;
+  }
+
+  .url-input-wrap {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 4px;
+    border-top: 1px dashed var(--border);
+  }
+  body.editing .url-input-wrap { display: flex; }
+
+  .url-input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13.5px;
+  }
+
+  .url-hint {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  .empty-state {
+    display: none;
+    text-align: center;
+    padding: 18px 12px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .empty-state.show { display: block; }
+
+  .notice {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.55;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--surface-2);
+  }
+
+  .footer-cta {
+    display: block;
+    text-align: center;
+    min-height: 48px;
+    line-height: 48px;
+    border-radius: 14px;
+    background: var(--ink);
+    color: var(--bg);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .saved-toast {
+    font-size: 12px;
+    color: var(--sage);
+    min-height: 18px;
+    text-align: right;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="card profile-card">
+      <div class="monogram">꽃</div>
+      <h1>어느꽃날</h1>
+      <div class="handle">@qud7926 · @someflower-s9p</div>
+      <p class="bio">꽃·향기·인테리어 소품으로 일상을 조금 더 다정하게 채우는 기록</p>
+      <div class="social-row">
+        <a class="social-btn" href="https://www.youtube.com/@someflower-s9p" target="_blank" rel="noopener noreferrer">유튜브</a>
+        <a class="social-btn" href="https://www.instagram.com/qud7926/" target="_blank" rel="noopener noreferrer">인스타</a>
+        <a class="social-btn" href="https://www.threads.com/@qud7926" target="_blank" rel="noopener noreferrer">스레드</a>
+      </div>
+    </section>
+
+    <main class="main-col">
+      <!-- 1. 직접 판매하는 공식 스마트스토어 -->
+      <section class="store-card">
+        <span class="store-badge">직접 판매 · 공식 스토어</span>
+        <h2 class="store-title">어느꽃날 스마트스토어</h2>
+        <p class="store-desc">어느꽃날에서 직접 준비해 판매하는 꽃·인테리어 소품은 여기에서 확인하실 수 있어요.</p>
+        <a class="store-cta" href="https://smartstore.naver.com/someflowerday" target="_blank" rel="noopener noreferrer">스마트스토어 바로가기</a>
+      </section>
+
+      <!-- 2. 매일 늘어나는 제휴 추천 픽 (쿠팡 파트너스) -->
+      <section class="card">
+        <div class="section-head">
+          <h2 class="section-title">추천 픽 (쿠팡 파트너스)</h2>
+        </div>
+        <p class="section-sub">어느꽃날이 직접 판매하지 않는 제휴 추천 상품입니다. 검색·카테고리로 바로 찾아보세요.</p>
+
+        <input type="search" class="search-input" id="searchInput" placeholder="상품명 검색 (예: 장미, 안개, 향수, 캔들)">
+
+        <div class="cat-tabs" id="catTabs">
+          <button type="button" class="cat-btn active" data-cat="all">전체</button>
+          <button type="button" class="cat-btn" data-cat="flower">꽃다발</button>
+          <button type="button" class="cat-btn" data-cat="perfume">향수</button>
+          <button type="button" class="cat-btn" data-cat="candle">캔들</button>
+          <button type="button" class="cat-btn" data-cat="interior">인테리어</button>
+        </div>
+
+        <div class="link-list" id="pickList">
+          <div class="link-item has-url" data-cat="flower" data-search="블뤼엔 생화 자나장미 꽃다발 S 30송이 혼합색상 졸업식 로켓배송">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag">꽃다발 · 졸업식</span>
+                <div class="link-title">블뤼엔 생화 자나장미 꽃다발 S 30송이, 혼합색상</div>
+                <div class="link-desc">28,900원 · 로켓배송 · 제휴 추천</div>
+              </div>
+              <a class="go-btn" href="https://link.coupang.com/a/jytcrUL5Jk" target="_blank" rel="noopener noreferrer">보러가기</a>
+            </div>
+          </div>
+
+          <div class="link-item has-url" data-cat="flower" data-search="코코도르팜 생화 안개 꽃다발 블루 겨울 선물 로켓배송">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag">꽃다발 · 겨울 선물</span>
+                <div class="link-title">코코도르팜 생화 안개 꽃다발, 블루</div>
+                <div class="link-desc">26,900원 · 로켓배송 · 제휴 추천</div>
+              </div>
+              <a class="go-btn" href="https://link.coupang.com/a/jyrP07wT6a" target="_blank" rel="noopener noreferrer">보러가기</a>
+            </div>
+          </div>
+
+          <div class="link-item has-url" data-cat="perfume" data-search="랑방 에끌라 드 아르페쥬 우먼 오 드 퍼퓸 30ml 향수 선물">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag">향수</span>
+                <div class="link-title">랑방 에끌라 드 아르페쥬 우먼 오 드 퍼퓸 30ml</div>
+                <div class="link-desc">41,100원 · 검색결과 제휴 링크</div>
+              </div>
+              <a class="go-btn" href="https://link.coupang.com/a/jwQr1oCDGS" target="_blank" rel="noopener noreferrer">보러가기</a>
+            </div>
+          </div>
+
+          <div class="link-item has-url" data-cat="candle" data-search="코멧 캔들 라지자 블랙체리 510g 2개 인테리어 로켓배송">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag">캔들 · 인테리어</span>
+                <div class="link-title">코멧 캔들 라지자, 블랙체리, 510g, 2개</div>
+                <div class="link-desc">15,490원 · 로켓배송 · 제휴 추천</div>
+              </div>
+              <a class="go-btn" href="https://link.coupang.com/a/jtsYxZqHHU" target="_blank" rel="noopener noreferrer">보러가기</a>
+            </div>
+          </div>
+
+          <div class="link-item has-url" data-cat="all" data-search="쿠팡 홈 로켓배송 전체 쇼핑">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag">전체 쇼핑</span>
+                <div class="link-title">쿠팡 홈 바로가기</div>
+                <div class="link-desc">어느꽃날 파트너스 메인 링크 · 로켓배송</div>
+              </div>
+              <a class="go-btn" href="https://link.coupang.com/a/jDqEOuUCYK" target="_blank" rel="noopener noreferrer">열기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="empty-state" id="emptyState">해당 조건의 추천 상품이 아직 없어요.</div>
+
+        <div class="notice">
+          이 섹션의 추천 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
+          표시 가격은 2026년 12월 기준이며, 실제 구매 시점의 가격·재고는 쿠팡에서 달라질 수 있습니다.
+        </div>
+      </section>
+
+      <!-- 3. 채널 바로가기 -->
+      <section class="card">
+        <div class="section-head">
+          <h2 class="section-title">어느꽃날 채널 바로가기</h2>
+        </div>
+        <div class="link-list">
+          <div class="link-item has-url">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag tip">꿀팁·쇼츠</span>
+                <div class="link-title">어느꽃날 유튜브</div>
+                <div class="link-desc">꽃 관리법과 30초 선물 추천 쇼츠</div>
+              </div>
+              <a class="go-btn" href="https://www.youtube.com/@someflower-s9p" target="_blank" rel="noopener noreferrer">열기</a>
+            </div>
+          </div>
+          <div class="link-item has-url">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag tip">릴스·기록</span>
+                <div class="link-title">어느꽃날 인스타그램</div>
+                <div class="link-desc">꽃·향기·인테리어 소품 일상</div>
+              </div>
+              <a class="go-btn" href="https://www.instagram.com/qud7926/" target="_blank" rel="noopener noreferrer">열기</a>
+            </div>
+          </div>
+          <div class="link-item has-url">
+            <div class="link-top">
+              <div class="link-info">
+                <span class="link-tag tip">후기·이야기</span>
+                <div class="link-title">어느꽃날 스레드</div>
+                <div class="link-desc">가격·구성 비교와 짧은 한 줄 추천</div>
+              </div>
+              <a class="go-btn" href="https://www.threads.com/@qud7926" target="_blank" rel="noopener noreferrer">열기</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer style="text-align:center;font-size:12px;color:var(--muted);padding:8px 0 4px;">
+        © 어느꽃날 · 공식 스토어 &amp; 제휴 추천 모음
+      </footer>
+    </main>
+  </div>
+
+<script>
+  (() => {
+    const searchInput = document.getElementById('searchInput');
+    const catBtns = Array.from(document.querySelectorAll('.cat-btn'));
+    const items = Array.from(document.querySelectorAll('#pickList .link-item'));
+    const emptyState = document.getElementById('emptyState');
+    let activeCat = 'all';
+
+    function filterList() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      let shown = 0;
+      items.forEach((item) => {
+        const cat = item.dataset.cat || 'all';
+        const hay = (item.dataset.search || item.textContent || '').toLowerCase();
+        const catOk = activeCat === 'all' || cat === activeCat;
+        const qOk = !q || hay.includes(q);
+        const visible = catOk && qOk;
+        item.classList.toggle('hidden', !visible);
+        if (visible) shown += 1;
+      });
+      emptyState.classList.toggle('show', shown === 0);
+    }
+
+    catBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat || 'all';
+        catBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        filterList();
+      });
+    });
+
+    searchInput.addEventListener('input', filterList);
+  })();
+</script>
+</body>
+</html>
