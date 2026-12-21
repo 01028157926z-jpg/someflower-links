@@ -347,6 +347,25 @@
     pointer-events: none;
   }
 
+  .reels-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+  .reels-btn:active { transform: scale(0.98); background: var(--rose-soft); border-color: var(--rose); }
+  .reels-icon { flex-shrink: 0; color: var(--rose); }
+
   .url-input-wrap {
     display: none;
     flex-direction: column;
@@ -463,6 +482,10 @@
               </div>
               <a class="go-btn" href="https://link.coupang.com/a/jE5p9HsgCa" target="_blank" rel="noopener noreferrer">보러가기</a>
             </div>
+            <a class="reels-btn" href="https://www.instagram.com/p/DhNWJUCSHJ9/" target="_blank" rel="noopener noreferrer">
+              <svg class="reels-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 9h18"/><path d="M8 3l3 6"/><path d="M14 3l3 6"/><path d="M10 13.2v5l4.6-2.5z" fill="currentColor" stroke="none"/></svg>
+              인스타그램 릴스 보기
+            </a>
           </div>
 
           <div class="link-item has-url" data-cat="candle" data-search="양키캔들 시그니처 라지 캔들 발삼 앤 시더 567g 1개 로켓배송">
