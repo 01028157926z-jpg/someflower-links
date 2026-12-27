@@ -192,6 +192,69 @@
   }
   .store-cta:active { transform: scale(0.98); background: var(--store-dark); }
 
+  /* 직접 판매 상품 카드 (오늘의 꽃다발) */
+  .store-product {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+  }
+
+  .store-product-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--store);
+    background: var(--sage-soft);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+
+  .store-product-title {
+    margin: 0 0 4px;
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .store-product-price {
+    margin: 0 0 2px;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .store-product-price span {
+    margin-left: 5px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .store-product-desc {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .store-product-info {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .store-product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
   .section-head {
     display: flex;
     align-items: center;
@@ -453,6 +516,29 @@
         <h2 class="store-title">어느꽃날 스마트스토어</h2>
         <p class="store-desc">어느꽃날에서 직접 준비해 판매하는 꽃·인테리어 소품은 여기에서 확인하실 수 있어요.</p>
         <a class="store-cta" href="https://smartstore.naver.com/someflowerday" target="_blank" rel="noopener noreferrer">스마트스토어 바로가기</a>
+
+        <div class="store-product">
+          <span class="store-product-tag">직접 판매 상품 · 오늘의 꽃다발</span>
+          <h3 class="store-product-title">어느꽃날 생화 꽃다발 택배 꽃배달 계절꽃 데일리 믹스 5~7줄기</h3>
+          <p class="store-product-price">14,600원<span>배송비 3,000원</span></p>
+          <p class="store-product-desc">계절꽃 + 소재 5~7줄기 랜덤 구성</p>
+          <ul class="store-product-info">
+            <li>로젠택배 · 제주·도서산간 배송 불가</li>
+            <li>당일 주문 → 다음날 출고 → 익일 도착</li>
+            <li>출고 월~금 · 도착 화~토 · 주말 미출고</li>
+          </ul>
+          <div class="store-product-actions">
+            <a class="store-cta" href="https://smartstore.naver.com/someflowerday/products/13935174004" target="_blank" rel="noopener noreferrer">스마트스토어 구매</a>
+            <a class="reels-btn" href="https://www.instagram.com/p/Dhb687TyI6n/" target="_blank" rel="noopener noreferrer">
+              <svg class="reels-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 9h18"/><path d="M8 3l3 6"/><path d="M14 3l3 6"/><path d="M10 13.2v5l4.6-2.5z" fill="currentColor" stroke="none"/></svg>
+              인스타그램 릴스 보기
+            </a>
+            <a class="reels-btn" href="https://www.threads.com/@qud7926/post/Dhauon6mFOJ" target="_blank" rel="noopener noreferrer">
+              <svg class="reels-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/><path d="M15.4 12v1.1a2.4 2.4 0 0 0 4.6.5V12"/></svg>
+              스레드 보기
+            </a>
+          </div>
+        </div>
       </section>
 
       <!-- 2. 매일 늘어나는 제휴 추천 픽 (쿠팡 파트너스) -->
